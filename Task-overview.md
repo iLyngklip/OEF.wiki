@@ -1,13 +1,10 @@
-Tasks to be made:
-
+## Tasks to be made:
 
 * Patrol different locations
 
 
-Tasks made:
+## Tasks made:
 
-
-### Tasks
 * [Clear enemies out of AO](https://github.com/Dalle12601/outpost.Takistan/wiki/Clear-enemies-out-of-AO)
 * [Deliver suplies to FOB](https://github.com/Dalle12601/outpost.Takistan/wiki/Deliver-suplied-to-FOB)
 * [Destroy IED Factory](https://github.com/Dalle12601/outpost.Takistan/wiki/Destroy-IED-Factory)
